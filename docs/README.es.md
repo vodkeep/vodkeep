@@ -2,26 +2,22 @@
 
 [English](https://github.com/vodkeep/vodkeep/blob/main/README.md) | [日本語](https://github.com/vodkeep/vodkeep/blob/main/docs/README.ja.md) | [한국어](https://github.com/vodkeep/vodkeep/blob/main/docs/README.ko.md) | [繁體中文](https://github.com/vodkeep/vodkeep/blob/main/docs/README.zh-TW.md) | **Español** | [简体中文](https://github.com/vodkeep/vodkeep/blob/main/docs/README.zh-CN.md)
 
-Grabador automático de transmisiones en directo para macOS y Windows. Detecta en segundo plano cuando tus canales favoritos comienzan un directo y guarda en tu ordenador el vídeo `.mp4` en calidad original junto con el chat en vivo sincronizado en formato `.ass`.
+¿El streamer borró el directo o quieres guardar clips sin marcas de agua? **VodKeep** es la app de escritorio para **Mac y Windows** pensada para **grabar directos automáticamente** en calidad original MP4 en tu propio PC, junto con todo el chat en vivo guardado aparte en subtítulos `.ass`.
 
-**Sitio oficial y descargas:** https://www.vodkeep.com/es/
+**Sitio web oficial y descarga gratuita:** https://www.vodkeep.com/es/
 
-## Características principales
+## Lo que hace VodKeep por ti
 
-- **Captura pura por protocolo** — Sin grabación de pantalla, sin ventanas abiertas ni superposiciones de interfaz.
-- **MP4 en calidad original** — Remux directo a `.mp4` sin recodificación ni pérdida de calidad de vídeo o audio.
-- **Chat en directo en subtítulos .ass** — Guarda los comentarios en tiempo real sincronizados con la línea de tiempo del vídeo.
-- **Monitoreo automático y horarios** — Comienza a grabar al detectar el inicio del directo y permite programar franjas horarias.
-- **Aplicación nativa para Mac y Windows** — Compatible con Mac Apple Silicon / Intel y Windows de 64 bits, con versión gratuita y planes Pro.
+- **Especialista en Kick, TikTok y Twitch** — Ideal si buscas cómo [grabar directos de Kick](https://www.vodkeep.com/es/kick-live-recorder), [grabar un Live de TikTok](https://www.vodkeep.com/es/tiktok-live-recorder) o [grabar streams de Twitch](https://www.vodkeep.com/es/twitch-recorder) automáticamente. Solo añade el canal una vez y VodKeep empezará a grabar en cuanto inicie el directo.
+- **Sin capturar pantalla ni dejar el navegador abierto** — Graba en segundo plano sin ocupar tu pantalla ni mezclar sonidos de notificaciones de tu ordenador.
+- **Vídeo limpio + chat guardado en .ass** — Perfecto también para Instagram Live o TikTok: el vídeo `.mp4` se guarda limpio sin comentarios tapando la imagen, y el chat queda sincronizado en un archivo `.ass` para activarlo cuando quieras en VLC o IINA.
+- **Sin límite de días ni archivos que caducan** — Todo queda guardado localmente en tu disco duro en máxima calidad original, sin depender de servidores en la nube.
+- **Grabación multicanal y horarios programados** — Monitorea varios creadores a la vez o define franjas horarias automáticas (disponible para Apple Silicon / Intel Mac y Windows 64 bits con plan gratuito).
 
 ## Plataformas compatibles
 
-Kick, Twitch, YouTube Live, TikTok Live, Instagram Live, CHZZK, SOOP, PandaLive, TwitCasting, SHOWROOM, 17LIVE y BIGO Live *(con Niconico Live, MixChannel y Whowatch disponibles en la próxima versión)*.
+Kick, TikTok Live, Twitch, YouTube Live, Instagram Live, CHZZK, SOOP, PandaLive, TwitCasting, SHOWROOM, 17LIVE y BIGO Live *(Niconico Live, MixChannel y Whowatch llegarán en la próxima actualización)*.
 
-## Reporte de errores y solicitudes
+## Soporte y sugerencias
 
-¿Encontraste un fallo o quieres pedir soporte para otra plataforma? Abre un reporte en [GitHub Issues](https://github.com/vodkeep/vodkeep/issues) o escríbenos a [support@vodkeep.com](mailto:support@vodkeep.com).
-
-## Licencia y aviso de uso
-
-VodKeep es una aplicación de escritorio de código cerrado distribuida desde su sitio web oficial. Este repositorio se destina únicamente a documentación pública, notas de lanzamiento y seguimiento de incidencias. Uso previsto exclusivamente para archivo local personal respetando los términos de cada plataforma y los derechos de autor de los creadores.
+¿Quieres pedir soporte para otra plataforma o reportar un fallo? Escríbenos en [GitHub Issues](https://github.com/vodkeep/vodkeep/issues) o a [support@vodkeep.com](mailto:support@vodkeep.com).
