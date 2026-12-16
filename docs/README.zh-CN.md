@@ -2,26 +2,22 @@
 
 [English](https://github.com/vodkeep/vodkeep/blob/main/README.md) | [日本語](https://github.com/vodkeep/vodkeep/blob/main/docs/README.ja.md) | [한국어](https://github.com/vodkeep/vodkeep/blob/main/docs/README.ko.md) | [繁體中文](https://github.com/vodkeep/vodkeep/blob/main/docs/README.zh-TW.md) | [Español](https://github.com/vodkeep/vodkeep/blob/main/docs/README.es.md) | **简体中文**
 
-支持 macOS 与 Windows 的全自动海外直播录制与弹幕本地留存工具。后台自动监测主播开播，无需挂着浏览器录屏，直接将原画无损 `.mp4` 视频与时间轴同步的实时弹幕字幕 `.ass` 保存到本地电脑。
+海外追星、VTuber 切片和直播归档必备的 **Mac / Windows 全自动直播录制软件**。把想追的主播加进列表，后台自动守候开播，无需开着浏览器录屏，直接把原画清晰度的 `.mp4` 视频和同步时间轴的实时弹幕（`.ass` 字幕）保存到本地电脑。
 
-**官方网站与下载：** https://www.vodkeep.com/zh/
+**官网与客户端下载：** https://www.vodkeep.com/zh/
 
-## 核心特性
+## 为什么好用
 
-- **纯协议抓流、告别录屏** — 无需开着浏览器窗口录屏，避免黑屏、系统杂音和界面遮挡。
-- **原画 MP4 无损封装** — 不进行二次转码，直接保留直播原始画质与音质并封装为 `.mp4`。
-- **实时弹幕保存为 .ass 字幕** — 同步抓取直播间评论并输出与视频时间轴对齐的 `.ass` 弹幕文件。
-- **后台开播监测与定时录制** — 检测到开播自动开录，支持设置每日定时录制时间段。
-- **原生兼容 Mac 与 Windows** — 支持 Apple Silicon / Intel Mac 及 Windows 64 位，提供免费版与 Pro 方案。
+- **开播自动录，不怕主播不留回放** — 支持 [Twitch 自动录制](https://www.vodkeep.com/zh/twitch-recorder)、[YouTube 直播录制](https://www.vodkeep.com/zh/youtube-live-recorder)、Kick、TikTok Live、Instagram Live 以及日韩热门平台。设定一次就能后台长期盯播，开播秒录，关播自动保存好 MP4。
+- **不用录屏，不占屏幕也录不进电脑杂音** — 不用挂着网页窗口录屏，平时照样打游戏、看剧或干活，哪怕熄屏或同时录几个房间都互不干扰。
+- **干净视频 + 独立 .ass 弹幕字幕** — 特别是录 IG / TikTok / 推特直播时，画面不会被评论区遮挡；观众聊天和弹幕单独存成对齐视频时间轴的 `.ass` 字幕，IINA / PotPlayer / VLC 播放时随心开关，做切片素材特别省事。
+- **多房间同时监控与定时任务** — 支持多个主播同时录制、自定义每天固定录制时间段和自动分段保存。
+- **Mac & Windows 原生客户端** — 兼容 M 系列芯片 / Intel Mac 及 Windows 电脑，免费版可直接挂机体验。
 
-## 支持平台
+## 支持的海外直播平台
 
 Twitch、YouTube Live、Kick、TikTok Live、Instagram Live、CHZZK、SOOP、PandaLive、TwitCasting、SHOWROOM、17LIVE、BIGO Live*（下个版本即将上线 Niconico Live、MixChannel 与 Whowatch）*。
 
-## 问题反馈与平台需求
+## 反馈与新平台需求
 
-如果在使用中遇到问题或希望新增其他直播平台，欢迎提交 [GitHub Issue](https://github.com/vodkeep/vodkeep/issues) 或发送邮件至 [support@vodkeep.com](mailto:support@vodkeep.com)。
-
-## 许可与合规声明
-
-VodKeep 为通过官方网站分发的闭源桌面端应用。本仓库仅用于多语言产品说明、更新说明及用户问题反馈，请遵守各直播平台服务条款及创作者版权，仅用于个人合法本地归档。
+有任何使用问题或想增加支持的直播平台，欢迎提交 [GitHub Issue](https://github.com/vodkeep/vodkeep/issues) 或发邮件给 [support@vodkeep.com](mailto:support@vodkeep.com)。
