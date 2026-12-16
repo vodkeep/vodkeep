@@ -2,26 +2,23 @@
 
 [English](https://github.com/vodkeep/vodkeep/blob/main/README.md) | **日本語** | [한국어](https://github.com/vodkeep/vodkeep/blob/main/docs/README.ko.md) | [繁體中文](https://github.com/vodkeep/vodkeep/blob/main/docs/README.zh-TW.md) | [Español](https://github.com/vodkeep/vodkeep/blob/main/docs/README.es.md) | [简体中文](https://github.com/vodkeep/vodkeep/blob/main/docs/README.zh-CN.md)
 
-Mac・Windows対応のデスクトップ型ライブ配信自動録画ソフト。配信開始をバックグラウンドで自動検知し、無劣化の元画質 `.mp4` と再生時間に同期したコメント字幕 `.ass` をローカルに保存します。
+推しの配信を見逃さない。**VodKeep** は、**Mac・Windows両対応のライブ配信自動録画アプリ**です。配信開始をバックグラウンドで自動検知し、アーカイブが残らない配信も元画質の `.mp4` 動画とコメント字幕（`.ass`）でパソコンにそのまま保存できます。
 
-**公式サイト・ダウンロード：** https://www.vodkeep.com/ja/
+**公式サイト・無料ダウンロード：** https://www.vodkeep.com/ja/
 
-## 主な特徴
+## 日本の推し活・配信リスナーに選ばれる理由
 
-- **画面録画なし（純粋プロトコル取得）** — ブラウザを開いたままの画面キャプチャ不要。黒画面やUIの映り込みがありません。
-- **元画質 MP4 無劣化保存** — 再エンコードを行わず、配信そのままの画質・音質で `.mp4` に保存します。
-- **コメントを .ass 字幕として保存** — 視聴者コメントを配信タイムラインに合わせて `.ass` 字幕ファイルへ出力します。
-- **バックグラウンド自動監視・予約録画** — 登録チャンネルの配信開始を自動検知し、指定時間帯のみの予約録画にも対応しています。
-- **Mac・Windows 両対応** — Apple Silicon / Intel Mac および Windows 64-bit 向けのネイティブデスクトップアプリです（無料版・Proプランあり）。
+- **ツイキャス・SHOWROOM・17LIVE を自動で録画** — [ツイキャス自動録画](https://www.vodkeep.com/ja/twitcasting-recorder)、[SHOWROOM自動録画](https://www.vodkeep.com/ja/showroom-recorder)、[17LIVE自動録画](https://www.vodkeep.com/ja/17live-recorder) に標準対応。URLを登録しておけば、配信開始と同時に自動で録画が始まります。
+- **画面録画じゃないから黒画面なし・他作業もOK** — ブラウザを開きっぱなしにして画面キャプチャする必要がありません。録画中に別の動画を見たり PC 作業をしても映像・音声に影響せず、通知音も入りません。
+- **コメントは映像に被らず .ass 字幕で別保存** — インスタライブや TikTok ライブも画面スッキリな素の映像で保存。視聴者コメントは動画の再生時間と同期した `.ass` 字幕ファイルとして保存されるため、IINA や VLC で好きな時にオン／オフできます。
+- **予約録画＆複数枠の同時録画** — 指定した時間帯だけのタイマー録画や、複数チャンネルの同時監視・同時録画にも対応しています。
+- **Mac（Mチップ / Intel）＆ Windows 対応** — Windows 専用ソフトが多い中、macOS でもネイティブで快適に動作します（無料版あり）。
 
-## 対応プラットフォーム
+## 対応サイト一覧
 
-Twitch、YouTube Live、Kick、TikTok Live、Instagram Live、TwitCasting（ツイキャス）、SHOWROOM、17LIVE、CHZZK、SOOP、PandaLive、BIGO Live（*ニコニコ生放送、ミクチャ / MixChannel、ふわっち / Whowatch も次期リリースで対応予定*）。
+TwitCasting（ツイキャス）、SHOWROOM、17LIVE、Instagram ライブ、TikTok ライブ、YouTube Live、Twitch、Kick、CHZZK、SOOP、PandaLive、BIGO Live  
+*(※ ニコニコ生放送・ミクチャ / MixChannel・ふわっち / Whowatch も次期アップデートで追加予定)*
 
-## 不具合報告・プラットフォーム追加リクエスト
+## お問い合わせ・対応サイトのリクエスト
 
-不具合のご報告や対応プラットフォームのご要望は、[GitHub Issues](https://github.com/vodkeep/vodkeep/issues) または [support@vodkeep.com](mailto:support@vodkeep.com) までお知らせください。
-
-## ライセンス・ご利用上の注意
-
-VodKeep は公式サイトから配布されるクローズドソースのデスクトップアプリケーションです。本リポジトリは製品ドキュメント、更新履歴、およびユーザーフィードバックの受付を目的としています。各配信プラットフォームの利用規約および配信者の著作権を遵守のうえ、個人での私的アーカイブ用途としてご利用ください。
+「この配信も録画したい」「使い方がわからない」などのご要望は、[GitHub Issues](https://github.com/vodkeep/vodkeep/issues) または [support@vodkeep.com](mailto:support@vodkeep.com) までお気軽にお送りください。
