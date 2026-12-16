@@ -2,26 +2,23 @@
 
 [English](https://github.com/vodkeep/vodkeep/blob/main/README.md) | [日本語](https://github.com/vodkeep/vodkeep/blob/main/docs/README.ja.md) | **한국어** | [繁體中文](https://github.com/vodkeep/vodkeep/blob/main/docs/README.zh-TW.md) | [Español](https://github.com/vodkeep/vodkeep/blob/main/docs/README.es.md) | [简体中文](https://github.com/vodkeep/vodkeep/blob/main/docs/README.zh-CN.md)
 
-Mac 및 Windows용 데스크톱 라이브 방송 자동 녹화 프로그램입니다. 즐겨찾는 채널의 방송 시작을 백그라운드에서 자동 감지하고, 무손실 원본 화질 `.mp4` 영상과 타임라인에 동기화된 실시간 채팅 자막 `.ass` 파일을 로컬에 저장합니다.
+복잡한 파이썬 스크립트나 명령어 입력 없이 클릭 몇 번으로 끝내는 **Mac · Windows용 치지직 · SOOP(숲) 자동 녹화 프로그램**. 스트리머가 방송을 켜면 백그라운드에서 즉시 감지해 1080p 원본 화질 `.mp4` 영상과 실시간 채팅(`.ass`)을 내 PC에 영구 저장합니다.
 
-**공식 웹사이트 및 다운로드:** https://www.vodkeep.com/ko/
+**공식 홈페이지 & 다운로드：** https://www.vodkeep.com/ko/
 
-## 주요 기능
+## 주요 기능 한눈에 보기
 
-- **화면 캡처 없는 순수 프로토콜 녹화** — 브라우저 창을 띄워 둘 필요 없이 백그라운드에서 깔끔하게 스트림을 직접 저장합니다.
-- **원본 화질 MP4 무손실 저장** — 재인코딩 없이 원본 영상·음성 품질 그대로 `.mp4` 파일로 보관합니다.
-- **실시간 채팅 자막(.ass) 저장** — 방송 시간대에 맞춘 실시간 채팅을 `.ass` 자막 파일로 함께 저장합니다.
-- **백그라운드 자동 감지 및 예약 녹화** — 채널이 켜지면 즉시 녹화를 시작하며 원하는 시간대만 예약 녹화할 수 있습니다.
-- **Mac / Windows 네이티브 지원** — Apple Silicon / Intel Mac 및 Windows 64-bit를 지원하며 무료 티어와 Pro 플랜을 제공합니다.
+- **파이썬(Python) · FFmpeg 수동 설치 불필요** — [치지직(CHZZK) 자동 녹화](https://www.vodkeep.com/ko/chzzk-recorder)나 [SOOP(숲 / 구 아프리카TV) 자동 녹화](https://www.vodkeep.com/ko/soop-recorder)를 위해 터미널을 열거나 환경 변수를 맞출 필요가 없습니다. 앱만 설치하면 바로 시작됩니다.
+- **다시보기가 지워져도 내 PC에 영구 소장** — 방송이 끝난 뒤 VOD가 삭제되거나 비공개로 전환되어도, 원본 화질 그대로 로컬 폴더에 `.mp4`로 안전하게 보관됩니다.
+- **화면 녹화가 아닌 백그라운드 자동 저장** — 브라우저 창을 계속 띄워 둘 필요 없이 조용히 백그라운드에서 녹화되며, 다른 작업이나 게임 중에도 방해받지 않습니다.
+- **실시간 채팅(.ass) 별도 저장** — 영상 화면을 가리지 않고 채팅창 내용을 시간대에 맞춘 `.ass` 자막 파일로 함께 저장해 나중에 플레이어에서 자막처럼 켜고 끌 수 있습니다.
+- **여러 방송 동시 녹화 & 예약 녹화** — [팬더티비(PandaLive) 녹화](https://www.vodkeep.com/ko/pandalive-recorder), 틱톡 라이브, 유튜브, 트위치, 킥까지 여러 채널을 동시에 감시하고 원하는 시간대만 예약 녹화할 수 있습니다.
+- **Mac & Windows 모두 지원 (무료 버전 제공)** — 윈도우 PC뿐만 아니라 애플 실리콘(M1~M4) / 인텔 맥에서도 깔끔하게 동작합니다.
 
 ## 지원 플랫폼
 
-CHZZK(치지직), SOOP(숲), PandaLive(팬더티비), Twitch, YouTube Live, Kick, TikTok Live, Instagram Live, TwitCasting, SHOWROOM, 17LIVE, BIGO Live *(Niconico Live, MixChannel, Whowatch는 다음 릴리스에 추가 예정)*.
+CHZZK(치지직), SOOP(숲), PandaLive(팬더티비), TikTok Live(틱톡 라이브), YouTube Live, Twitch, Kick, Instagram Live, TwitCasting, SHOWROOM, 17LIVE, BIGO Live *(Niconico Live, MixChannel, Whowatch 곧 지원 예정)*.
 
-## 버그 제보 및 플랫폼 추가 요청
+## 문의 및 플랫폼 추가 요청
 
-문제를 발견하셨거나 새로운 라이브 플랫폼 지원을 요청하고 싶다면 [GitHub Issues](https://github.com/vodkeep/vodkeep/issues)에 글을 남기거나 [support@vodkeep.com](mailto:support@vodkeep.com)으로 연락해 주세요.
-
-## 라이선스 및 이용 안내
-
-VodKeep은 공식 웹사이트를 통해 배포되는 비공개 소스 데스크톱 애플리케이션입니다. 이 저장소는 다국어 안내 문서, 업데이트 기록 및 사용자 피드백 접수를 위해 운영됩니다. 각 플랫폼의 이용 약관과 크리에이터의 저작권을 준수하여 개인 소장 목적으로만 이용해 주세요.
+원하시는 플랫폼 추가 요청이나 오류 제보는 [GitHub Issues](https://github.com/vodkeep/vodkeep/issues) 또는 [support@vodkeep.com](mailto:support@vodkeep.com)으로 보내주세요.
