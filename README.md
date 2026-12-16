@@ -1,5 +1,7 @@
 # VodKeep
 
+**English** | [日本語](https://github.com/vodkeep/vodkeep/blob/main/docs/README.ja.md) | [한국어](https://github.com/vodkeep/vodkeep/blob/main/docs/README.ko.md) | [繁體中文](https://github.com/vodkeep/vodkeep/blob/main/docs/README.zh-TW.md) | [Español](https://github.com/vodkeep/vodkeep/blob/main/docs/README.es.md) | [简体中文](https://github.com/vodkeep/vodkeep/blob/main/docs/README.zh-CN.md)
+
 Desktop live stream archiver for macOS and Windows. Auto-detects when your favorite channels go live and saves original-quality `.mp4` video alongside timeline-synced `.ass` live chat locally on your computer.
 
 **Official Website & Downloads:** https://www.vodkeep.com
