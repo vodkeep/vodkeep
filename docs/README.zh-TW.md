@@ -1,27 +1,62 @@
-# VodKeep
+# VodKeep（繁體中文）
 
-[English](https://github.com/vodkeep/vodkeep/blob/main/README.md) | [日本語](https://github.com/vodkeep/vodkeep/blob/main/docs/README.ja.md) | [한국어](https://github.com/vodkeep/vodkeep/blob/main/docs/README.ko.md) | **繁體中文** | [Español](https://github.com/vodkeep/vodkeep/blob/main/docs/README.es.md) | [简体中文](https://github.com/vodkeep/vodkeep/blob/main/docs/README.zh-CN.md)
+[English](../README.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [简体中文](README.zh-CN.md) | **繁體中文** | [Español](README.es.md)
 
-推主沒開 VOD 也不怕錯過！**VodKeep**（`v1.0.3`）是專為 **Mac 與 Windows** 設計的**直播自動錄影工具**，在背景自動偵測實況主開台，不用開著瀏覽器螢幕錄影，直接將最高原畫質 `.mp4` 影片與同步時間軸的即時彈幕（`.ass` 字幕）儲存在自己電腦裡。
+專為 **Mac 與 Windows** 設計的**直播自動錄影工具**（`v1.0.3`）。免手動安裝 FFmpeg 或 Python，於背景偵測開台並將原畫無重編碼封裝為 `.mp4`，同時可將即時聊天室匯出為獨立的 `.ass` 彈幕字幕。
 
-- **官方網站與免費下載：** https://www.vodkeep.com/zh-tw/
-- **Microsoft Store（Windows 版）：** https://apps.microsoft.com/detail/9N94943B40QG
-- **瀏覽器擴充說明（Chrome / Edge）：** https://www.vodkeep.com/zh-tw/extension/
-- **Chrome 線上應用程式商店：** https://chromewebstore.google.com/detail/cdaoknegpnfajbpcioekdcmmgfemahgg
-- **Microsoft Edge 附加元件：** https://microsoftedge.microsoft.com/addons/detail/enmkdfiagcgdkhhhplimihiiobjcmegi
+![VodKeep 桌面端介面示意（macOS / Windows）](../assets/vodkeep-desktop-preview.png)
 
-## 為什麼實況剪輯與追星族都愛用 VodKeep
+## 下載與官方連結
 
-- **開台自動背景開錄** — 支援 [Twitch 直播自動錄影](https://www.vodkeep.com/zh-tw/twitch-recorder/)、[17LIVE 直播錄影](https://www.vodkeep.com/zh-tw/17live-recorder/)、[TikTok 直播錄製](https://www.vodkeep.com/zh-tw/tiktok-live-recorder/) 與 YouTube / IG 直播。貼上頻道網址後即在背景等候，一開播就立刻保存，不怕實況主事後刪檔或關閉重播。
-- **不用螢幕錄影，不佔桌面也沒有雜音** — 不需要開著直播網頁佔用螢幕，錄影時可以照常追劇、打遊戲或關掉顯示器，系統通知音也不會錄進去。
-- **彈幕不遮畫面，獨立存成 .ass 字幕** — 錄下來的 MP4 乾乾淨淨沒有留言擋住畫面；聊天室互動會完整存成時間軸同步的 `.ass` 字幕檔，用 VLC 或 IINA 播放可自由開關彈幕效果，剪輯精華超方便。
-- **支援多頻道同時錄製與定時排程** — 可同時追多個實況台，並支援設定每天自動錄影時段與分段存檔。
-- **原生支援 macOS 與 Windows** — 支援 Apple Silicon / Intel Mac 及 Windows 電腦，提供免費版試用體驗。
+| 項目 | 連結 |
+| --- | --- |
+| **macOS（Apple Silicon）** | [下載 `.dmg`（arm64）](https://api.vodkeep.com/api/download/vodkeep?platform=mac_arm) |
+| **macOS（Intel）** | [下載 `.dmg`（x64）](https://api.vodkeep.com/api/download/vodkeep?platform=mac_x64) |
+| **Windows 10/11** | [Microsoft Store（`9N94943B40QG`）](https://apps.microsoft.com/detail/9N94943B40QG?cid=vodkeep_github) |
+| **Chrome 擴充功能** | [VodKeep Companion — Chrome 線上應用程式商店](https://chromewebstore.google.com/detail/cdaoknegpnfajbpcioekdcmmgfemahgg) |
+| **Edge 擴充功能** | [VodKeep Companion — Edge 附加元件](https://microsoftedge.microsoft.com/addons/detail/enmkdfiagcgdkhhhplimihiiobjcmegi) |
+| **官方網站** | [vodkeep.com/zh-tw/](https://www.vodkeep.com/zh-tw/) |
+| **30 秒操作示意** | [在 YouTube 觀看操作示意](https://youtu.be/AWBz5zXl6eY) |
+| **回報與聯絡** | [YouTube `@vodkeep`](https://www.youtube.com/@vodkeep) · [X `@vodkeep`](https://x.com/vodkeep) · [Issues](https://github.com/vodkeep/vodkeep/issues) |
 
-## 目前支援的直播平台（15 個）
+## 主要特色
 
-Twitch、17LIVE、YouTube Live、TikTok Live、Instagram Live、Kick、SHOWROOM、TwitCasting、CHZZK、SOOP、PandaLive、BIGO Live、Niconico 生放送、MixChannel、Whowatch。
+- **免手動安裝 FFmpeg / Python** — 首次啟動若缺少元件，會自動連網下載準備。
+- **Mac（Apple Silicon / Intel）與 Windows 原生桌面版** — 無須開著瀏覽器分頁螢幕錄影。
+- **原畫 `.mp4` + 獨立 `.ass` 字幕** — 彈幕不燒錄於畫面，支援於 VLC、IINA 等播放器自由開關。
+- **免輸入密碼的本機登入同步** — 在 Chrome / Edge 登入後透過 VodKeep Companion 同步（工作階段過期需重新同步）。
 
-## 問題回報與建議新增平台
+## 支援的直播平台（15 個）
 
-想敲碗其他直播平台或有操作疑問，歡迎直接在 [GitHub Issues](https://github.com/vodkeep/vodkeep/issues) 留言，或寄信至 [support@vodkeep.com](mailto:support@vodkeep.com)。
+![VodKeep 支援的 15 個直播平台](../assets/vodkeep-platforms-15.png)
+
+| 地區 | 平台 | 瀏覽器登入同步 | 彈幕（`.ass`） | 平台說明頁 |
+| --- | --- | :---: | :---: | --- |
+| 全球 | **YouTube Live** | 選用 | 支援* | [YouTube 直播錄影](https://www.vodkeep.com/zh-tw/youtube-live-recorder/) |
+| 全球 | **Twitch** | 選用 | 支援* | [Twitch 錄影程式](https://www.vodkeep.com/zh-tw/twitch-recorder/) |
+| 全球 | **TikTok Live** | 選用 | 支援* | [TikTok 直播錄影](https://www.vodkeep.com/zh-tw/tiktok-live-recorder/) |
+| 全球 | **Instagram Live** | **必須** | 支援* | [IG 直播錄影](https://www.vodkeep.com/zh-tw/instagram-live-recorder/) |
+| 全球 | **BIGO Live** | **必須** | 支援* | [BIGO Live 錄影](https://www.vodkeep.com/zh-tw/bigo-live-recorder/) |
+| 全球 | **Kick** | 不需要 | 支援* | [Kick 直播錄影](https://www.vodkeep.com/zh-tw/kick-live-recorder/) |
+| 台灣 / 日本 | **17LIVE** | 不需要 | 支援* | [17LIVE 錄影](https://www.vodkeep.com/zh-tw/17live-recorder/) |
+| 日本 | **TwitCasting** | 不需要 | 支援* | [TwitCasting 錄影](https://www.vodkeep.com/zh-tw/twitcasting-recorder/) |
+| 日本 | **Niconico Live** | 不需要 | 支援* | [Niconico 錄影](https://www.vodkeep.com/zh-tw/nicolive-recorder/) |
+| 日本 | **SHOWROOM** | 不需要 | 支援* | [SHOWROOM 錄影](https://www.vodkeep.com/zh-tw/showroom-recorder/) |
+| 日本 | **MixChannel** | 不需要 | 支援* | [MixChannel 錄影](https://www.vodkeep.com/zh-tw/mixch-recorder/) |
+| 日本 | **Whowatch** | 不需要 | 支援* | [Whowatch 錄影](https://www.vodkeep.com/zh-tw/whowatch-recorder/) |
+| 韓國 | **CHZZK** | 選用 | 支援* | [CHZZK 錄影](https://www.vodkeep.com/zh-tw/chzzk-recorder/) |
+| 韓國 | **SOOP** | 選用 | 支援* | [SOOP 錄影](https://www.vodkeep.com/zh-tw/soop-recorder/) |
+| 韓國 | **PandaLive** | 選用 | 支援* | [PandaLive 錄影](https://www.vodkeep.com/zh-tw/pandalive-recorder/) |
+
+*\*開啟彈幕錄製且直播可取得聊天訊息時會匯出獨立 `.ass` 字幕。**BIGO Live** 與 **Instagram Live** 須先完成瀏覽器登入同步才能開始監測或錄影（過期請重新同步）。*
+
+## 免費方案與使用邊界
+
+- **免費方案：** 涵蓋全部 15 個平台，無錄影時長上限與浮水印，但**同時最多監測或錄製 1 個頻道（等待開台亦計入名額）**。
+- **關閉視窗 vs 結束程式：** 關閉視窗會隱藏至背景繼續任務，完全結束程式會停止所有任務。
+- **休眠與重新開機：** 電腦休眠期間會漏錄，喚醒後僅在直播仍進行且成功重連時繼續。**Microsoft Store Windows 版**如需開機後自動恢復監測，須**同時**在 Windows `設定 → 應用程式 → 啟動` 開啟自啟，並於 VodKeep 設定開啟 **「啟動時自動開始錄製」**。
+- **僅支援即時直播：** 無法事後下載已結束、設為不公開或已刪除的回放。
+
+## 回報與支援
+
+[GitHub Issues](https://github.com/vodkeep/vodkeep/issues) 或來信 [support@vodkeep.com](mailto:support@vodkeep.com)。
