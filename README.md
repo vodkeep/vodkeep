@@ -1,39 +1,66 @@
 # VodKeep
 
-**English** | [日本語](https://github.com/vodkeep/vodkeep/blob/main/docs/README.ja.md) | [한국어](https://github.com/vodkeep/vodkeep/blob/main/docs/README.ko.md) | [繁體中文](https://github.com/vodkeep/vodkeep/blob/main/docs/README.zh-TW.md) | [Español](https://github.com/vodkeep/vodkeep/blob/main/docs/README.es.md) | [简体中文](https://github.com/vodkeep/vodkeep/blob/main/docs/README.zh-CN.md)
+**English** | [日本語](docs/README.ja.md) | [한국어](docs/README.ko.md) | [简体中文](docs/README.zh-CN.md) | [繁體中文](docs/README.zh-TW.md) | [Español](docs/README.es.md)
 
-Never miss an unarchived stream again. **VodKeep** (`v1.0.3`) is a macOS & Windows desktop app (with Chrome & Edge companion extensions) to **auto-record live streams** in the background and save original-quality `.mp4` video permanently on your local drive — alongside separate, toggleable `.ass` live chat subtitles.
+A **macOS & Windows desktop live stream recorder** (`v1.0.3`) with Chrome & Edge companion extensions. Monitor channels in the background, save source-quality video remuxed to `.mp4` without re-encoding, and export live chat as a separate, toggleable `.ass` subtitle file.
 
-## 30-Second Demo & Official Channels
+![VodKeep desktop preview for macOS and Windows](assets/vodkeep-desktop-preview.png)
 
-- **Official Website & Download (macOS / Windows):** https://www.vodkeep.com/en/
-- **Microsoft Store (Windows):** https://apps.microsoft.com/detail/9N94943B40QG
-- **30-Second Demo (YouTube):** https://youtu.be/jibcHfK7YVQ
-- **YouTube Official Channel:** https://www.youtube.com/@vodkeep
-- **X (Twitter):** https://x.com/vodkeep
-- **Companion Extension Guide:** https://www.vodkeep.com/en/extension/
-- **Chrome Web Store:** https://chromewebstore.google.com/detail/cdaoknegpnfajbpcioekdcmmgfemahgg
-- **Microsoft Edge Add-ons:** https://microsoftedge.microsoft.com/addons/detail/enmkdfiagcgdkhhhplimihiiobjcmegi
+## Downloads & Official Links
 
-## Why Creators & Fans Use VodKeep
+| Target | Link |
+| --- | --- |
+| **macOS (Apple Silicon)** | [Download `.dmg` (arm64)](https://api.vodkeep.com/api/download/vodkeep?platform=mac_arm) |
+| **macOS (Intel)** | [Download `.dmg` (x64)](https://api.vodkeep.com/api/download/vodkeep?platform=mac_x64) |
+| **Windows 10/11** | [Microsoft Store (`9N94943B40QG`)](https://apps.microsoft.com/detail/9N94943B40QG?cid=vodkeep_github) |
+| **Chrome Extension** | [VodKeep Companion — Chrome Web Store](https://chromewebstore.google.com/detail/cdaoknegpnfajbpcioekdcmmgfemahgg) |
+| **Edge Extension** | [VodKeep Companion — Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/enmkdfiagcgdkhhhplimihiiobjcmegi) |
+| **Official Website** | [vodkeep.com/en/](https://www.vodkeep.com/en/) |
+| **30s Walkthrough** | [Watch product walkthrough on YouTube](https://youtu.be/jibcHfK7YVQ) |
+| **Updates & Support** | [YouTube `@vodkeep`](https://www.youtube.com/@vodkeep) · [X `@vodkeep`](https://x.com/vodkeep) · [Issues](https://github.com/vodkeep/vodkeep/issues) |
 
-- **Auto-starts the moment a channel goes live** — Add live or offline channels once (or click once from Chrome/Edge) and let VodKeep monitor quietly in the background.
-- **No cloud retention expiry or hourly cloud fees** — Looking for a local [StreamRecorder alternative](https://www.vodkeep.com/en/alternatives/streamrecorder/)? Everything saves directly to your hard drive in original source MP4 quality with no cloud limits or expiring replays.
-- **Clean video with toggleable `.ass` live chat** — Built for viewers who want to [record Instagram Live without comments](https://www.vodkeep.com/en/instagram-live-recorder/) burned onto the video. Chat saves in a separate timeline-synced `.ass` subtitle file you can turn on or off in VLC, IINA, or mpv.
-- **Zero screen recording** — No browser window capture needed; keep working or watching other tabs with zero system notification sounds in your recording.
-- **Browser session sync (no password sharing)** — For login-required or subscriber streams, the [Chrome & Edge companion extension](https://www.vodkeep.com/en/extension/) syncs your existing browser session locally over `127.0.0.1` to the desktop app.
-- **Mac & Windows ready** — Native app for Apple Silicon, Intel Mac, and Windows 64-bit (including Microsoft Store).
+## Desktop GUI vs CLI Scripts
+
+Many live stream recorders on GitHub require Python, Docker, manual FFmpeg setup, or copying cookies from DevTools. VodKeep is built for viewers and clippers who prefer a native desktop app:
+
+- **No manual FFmpeg or Python setup** — If required components are missing on first launch, VodKeep downloads them automatically.
+- **Native macOS & Windows app** — Runs directly on Apple Silicon Macs, Intel Macs, and Windows 10/11 without terminal windows or screen recording.
+- **1-click browser session sync** — Sign in inside Chrome or Edge and sync via VodKeep Companion without typing platform passwords into the desktop app (re-sync if a session expires).
+- **Local `.mp4` + separate `.ass` chat** — Streams save directly to your chosen folder without cloud expiration; live chat saves separately when enabled and available, so you can toggle it in VLC, IINA, or mpv.
+
+Looking for a local-first comparison? See [VodKeep vs StreamRecorder.io](https://www.vodkeep.com/en/alternatives/streamrecorder/) and [VodKeep vs Streamlink / yt-dlp](https://www.vodkeep.com/en/alternatives/streamlink-gui/).
 
 ## Supported Platforms (15)
 
-Twitch, YouTube Live, Kick, TikTok Live, Instagram Live, CHZZK, SOOP, PandaLive, TwitCasting, SHOWROOM, 17LIVE, BIGO Live, Niconico Live, MixChannel, and Whowatch.
+![15 supported live streaming platforms in VodKeep](assets/vodkeep-platforms-15.png)
 
-## Free Plan & Good to Know (Clear Boundaries)
+| Region | Platform | Browser Login Sync | Live Chat (`.ass`) | Platform Guide |
+| --- | --- | :---: | :---: | --- |
+| Global | **Twitch** | Optional | Yes* | [Twitch Recorder](https://www.vodkeep.com/en/twitch-recorder/) |
+| Global | **YouTube Live** | Optional | Yes* | [YouTube Live Recorder](https://www.vodkeep.com/en/youtube-live-recorder/) |
+| Global | **TikTok Live** | Optional | Yes* | [TikTok Live Recorder](https://www.vodkeep.com/en/tiktok-live-recorder/) |
+| Global | **Instagram Live** | **Required** | Yes* | [Instagram Live Recorder](https://www.vodkeep.com/en/instagram-live-recorder/) |
+| Global | **Kick** | Not required | Yes* | [Kick Live Recorder](https://www.vodkeep.com/en/kick-live-recorder/) |
+| Global | **BIGO Live** | **Required** | Yes* | [BIGO Live Recorder](https://www.vodkeep.com/en/bigo-live-recorder/) |
+| Korea | **CHZZK** | Optional | Yes* | [CHZZK Recorder](https://www.vodkeep.com/en/chzzk-recorder/) |
+| Korea | **SOOP** | Optional | Yes* | [SOOP Recorder](https://www.vodkeep.com/en/soop-recorder/) |
+| Korea | **PandaLive** | Optional | Yes* | [PandaLive Recorder](https://www.vodkeep.com/en/pandalive-recorder/) |
+| Japan | **TwitCasting** | Not required | Yes* | [TwitCasting Recorder](https://www.vodkeep.com/en/twitcasting-recorder/) |
+| Japan | **SHOWROOM** | Not required | Yes* | [SHOWROOM Recorder](https://www.vodkeep.com/en/showroom-recorder/) |
+| Japan | **Niconico Live** | Not required | Yes* | [Niconico Live Recorder](https://www.vodkeep.com/en/nicolive-recorder/) |
+| Japan | **MixChannel** | Not required | Yes* | [MixChannel Recorder](https://www.vodkeep.com/en/mixch-recorder/) |
+| Japan | **Whowatch** | Not required | Yes* | [Whowatch Recorder](https://www.vodkeep.com/en/whowatch-recorder/) |
+| Japan / TW | **17LIVE** | Not required | Yes* | [17LIVE Recorder](https://www.vodkeep.com/en/17live-recorder/) |
 
-- **Free tier:** Includes **1 live room with unlimited local recording hours** across all 15 platforms and no watermark (upgrade only if you want multi-room simultaneous recording).
-- **Local execution:** Because recordings save directly on your Mac or Windows machine (not on a cloud server), your computer must stay awake while monitoring or recording.
-- **Real-time capture only:** VodKeep records live streams as they broadcast — streams that have already ended without a public VOD cannot be recovered afterward.
+*\*Live chat saves as a separate `.ass` file when chat recording is enabled and the broadcast exposes chat messages. For **BIGO Live** and **Instagram Live**, you must sign in via Chrome/Edge and sync with VodKeep Companion before monitoring or recording can start (re-sync whenever your session expires).*
 
-## Need Help or Want a New Platform?
+## Free Plan & Clear Boundaries
 
-Open a request in [GitHub Issues](https://github.com/vodkeep/vodkeep/issues) or email [support@vodkeep.com](mailto:support@vodkeep.com).
+- **Free plan:** Covers all 15 platforms with no recording duration cap and no watermarks, limited to **1 monitored or recording room at a time** (rooms waiting to go live count toward this slot). Upgrade to Pro only if you need multi-room monitoring/recording.
+- **Close window vs quit:** Closing the window hides VodKeep to the background so tasks continue; quitting the app stops tasks.
+- **Sleep & reboot:** Recording misses time while your computer sleeps and resumes only if the stream is still live and reconnects. For the **Microsoft Store Windows build**, resuming monitoring after a reboot requires enabling **both** VodKeep in `Windows Settings → Apps → Startup` **and** **"Auto-Start Tasks on Launch"** inside VodKeep Settings.
+- **Live broadcasts only:** VodKeep records active live streams; it cannot recover broadcasts that have already ended, been made private, or been deleted.
+
+## Feedback & Support
+
+Open an issue in [GitHub Issues](https://github.com/vodkeep/vodkeep/issues) or email [support@vodkeep.com](mailto:support@vodkeep.com).
