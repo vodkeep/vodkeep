@@ -1,39 +1,63 @@
-# VodKeep
+# VodKeep（日本語）
 
-[English](https://github.com/vodkeep/vodkeep/blob/main/README.md) | **日本語** | [한국어](https://github.com/vodkeep/vodkeep/blob/main/docs/README.ko.md) | [繁體中文](https://github.com/vodkeep/vodkeep/blob/main/docs/README.zh-TW.md) | [Español](https://github.com/vodkeep/vodkeep/blob/main/docs/README.es.md) | [简体中文](https://github.com/vodkeep/vodkeep/blob/main/docs/README.zh-CN.md)
+[English](../README.md) | **日本語** | [한국어](README.ko.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [Español](README.es.md)
 
-推しのゲリラ配信やアーカイブが残らない限定配信を見逃さない。**VodKeep**（最新 `v1.0.3`）は、**Mac・Windows両対応のライブ配信自動録画アプリ**（Chrome / Edge 拡張機能連携対応）です。配信開始をバックグラウンドで自動検知し、元の画質のままの `.mp4` 動画とオン／オフ切り替え可能なコメント字幕（`.ass`）を自分のパソコンにローカル保存できます。
+**Mac・Windows 両対応のライブ配信自動録画ソフト**（`v1.0.3`）。配信者URLを登録しておくだけでバックグラウンド待機し、映像は再エンコードなしの `.mp4`、コメントは別ファイルの `.ass` 字幕としてローカルに保存します。
 
-## 30秒デモ動画・公式リンク
+![VodKeep デスクトップUIイメージ（macOS / Windows）](../assets/vodkeep-desktop-preview.png)
 
-- **日本語公式サイト・無料ダウンロード：** https://www.vodkeep.com/ja/
-- **Microsoft Store（Windows 版）：** https://apps.microsoft.com/detail/9N94943B40QG
-- **ツイキャス自動録画 特設ページ：** https://www.vodkeep.com/ja/twitcasting-recorder/
-- **30秒デモ動画（YouTube）：** https://youtu.be/WOZjulTuzkA
-- **公式 YouTube チャンネル：** https://www.youtube.com/@vodkeep
-- **公式 X（旧Twitter）：** https://x.com/vodkeep
-- **Chrome / Edge 拡張機能ガイド：** https://www.vodkeep.com/ja/extension/
-- **Chrome ウェブストア：** https://chromewebstore.google.com/detail/cdaoknegpnfajbpcioekdcmmgfemahgg
-- **Microsoft Edge アドオン：** https://microsoftedge.microsoft.com/addons/detail/enmkdfiagcgdkhhhplimihiiobjcmegi
+## ダウンロード・公式リンク
 
-## 日本の推し活・配信リスナーに選ばれる理由
+| 対象 | リンク |
+| --- | --- |
+| **macOS（Apple Silicon）** | [`.dmg` をダウンロード（arm64）](https://api.vodkeep.com/api/download/vodkeep?platform=mac_arm) |
+| **macOS（Intel）** | [`.dmg` をダウンロード（x64）](https://api.vodkeep.com/api/download/vodkeep?platform=mac_x64) |
+| **Windows 10/11** | [Microsoft Store（`9N94943B40QG`）](https://apps.microsoft.com/detail/9N94943B40QG?cid=vodkeep_github) |
+| **Chrome 拡張機能** | [VodKeep Companion — Chrome ウェブストア](https://chromewebstore.google.com/detail/cdaoknegpnfajbpcioekdcmmgfemahgg) |
+| **Edge 拡張機能** | [VodKeep Companion — Edge アドオン](https://microsoftedge.microsoft.com/addons/detail/enmkdfiagcgdkhhhplimihiiobjcmegi) |
+| **公式サイト** | [vodkeep.com/ja/](https://www.vodkeep.com/ja/) |
+| **30秒の操作デモ** | [YouTube で操作デモを見る](https://youtu.be/WOZjulTuzkA) |
+| **サポート・要望** | [YouTube `@vodkeep`](https://www.youtube.com/@vodkeep) · [X `@vodkeep`](https://x.com/vodkeep) · [Issues](https://github.com/vodkeep/vodkeep/issues) |
 
-- **ツイキャス・ニコ生・SHOWROOM・17LIVE・ふわっち・ミクチャを自動録画** — [ツイキャス自動録画](https://www.vodkeep.com/ja/twitcasting-recorder/)、[ニコニコ生放送](https://www.vodkeep.com/ja/nicolive-recorder/)、[SHOWROOM自動録画](https://www.vodkeep.com/ja/showroom-recorder/)、[17LIVE自動録画](https://www.vodkeep.com/ja/17live-recorder/)、[ふわっち](https://www.vodkeep.com/ja/whowatch-recorder/)、[ミクチャ](https://www.vodkeep.com/ja/mixch-recorder/) に標準対応。URLを登録しておけば、オフラインのときから静かに待機して開演と同時に自動で録画が始まります。
-- **画面録画じゃないから黒画面なし・他作業もOK** — ブラウザを開きっぱなしにして画面キャプチャする必要がありません。録画中に別の動画を見たり PC 作業をしても映像・音声に影響せず、通知音も入りません。
-- **コメントは映像に被らず .ass 字幕で別保存** — インスタライブや TikTok ライブも画面スッキリな素の映像で保存。視聴者コメントは動画の再生時間と同期した `.ass` 字幕ファイルとして保存されるため、VLC や IINA で再生時に表示のオン／オフを切り替えられます。
-- **ブラウザ拡張機能でワンクリック連携** — Chrome / Edge で配信を開いたままワンクリックで待機リストに追加でき、合言葉やログインが必要な枠もパスワード入力なしでローカル（`127.0.0.1`）経由でログイン状態を同期できます。
-- **予約録画＆長時間分割・音声のみ保存** — 指定した時間帯だけのタイマー録画、ファイル分割、音声のみ保存にも対応しています。
+## 主な特徴（コマンド操作不要）
+
+- **Mac（Apple Silicon / Intel）と Windows の両方に対応** — Windows専用の従来ツール（録画君・とるキャス等）が使えない Mac 環境でもそのまま動作します。
+- **FFmpeg・Python の手動インストール不要** — 初回起動時に必要なコンポーネントが不足している場合は自動でダウンロードされます。
+- **画面録画ではないため、裏で自動待機できる** — ブラウザを開き続ける必要はなく、配信開始を検知して自動録画を始めます。
+- **映像とコメントを分離保存** — 映像は元画質のまま `.mp4` にまとめ、コメントは設定を有効にして取得できる場合に別の `.ass` 字幕ファイルとして保存（VLC / IINA でオン・オフ可）。
+- **ブラウザ拡張でログイン連携（パスワード入力不要）** — ログインが必要なプラットフォームでは、Chrome / Edge でログイン後に VodKeep Companion から本機内で同期できます（セッション期限切れ時は再同期が必要です）。
 
 ## 対応サイト一覧（全15サイト）
 
-TwitCasting（ツイキャス）、ニコニコ生放送（Niconico Live）、SHOWROOM、17LIVE、ふわっち（Whowatch）、ミクチャ（MixChannel）、Instagram ライブ、TikTok ライブ、YouTube Live、Twitch、Kick、CHZZK、SOOP、PandaLive、BIGO Live。
+![VodKeep 対応15サイト一覧](../assets/vodkeep-platforms-15.png)
 
-## 無料プランとご利用前の確認事項
+| 地域 | サイト | ログイン同期 | コメント（`.ass`） | ガイドページ |
+| --- | --- | :---: | :---: | --- |
+| 日本 | **TwitCasting（ツイキャス）** | 不要 | 対応* | [ツイキャス自動録画](https://www.vodkeep.com/ja/twitcasting-recorder/) |
+| 日本 | **Niconico Live（ニコ生）** | 不要 | 対応* | [ニコ生自動録画](https://www.vodkeep.com/ja/nicolive-recorder/) |
+| 日本 | **SHOWROOM** | 不要 | 対応* | [SHOWROOM自動録画](https://www.vodkeep.com/ja/showroom-recorder/) |
+| 日本 | **MixChannel（ミクチャ）** | 不要 | 対応* | [ミクチャ自動録画](https://www.vodkeep.com/ja/mixch-recorder/) |
+| 日本 | **Whowatch（ふわっち）** | 不要 | 対応* | [ふわっち自動録画](https://www.vodkeep.com/ja/whowatch-recorder/) |
+| 日本 / 台湾 | **17LIVE** | 不要 | 対応* | [17LIVE自動録画](https://www.vodkeep.com/ja/17live-recorder/) |
+| グローバル | **YouTube Live** | 任意 | 対応* | [YouTube Live自動録画](https://www.vodkeep.com/ja/youtube-live-recorder/) |
+| グローバル | **Twitch** | 任意 | 対応* | [Twitch自動録画](https://www.vodkeep.com/ja/twitch-recorder/) |
+| グローバル | **TikTok Live** | 任意 | 対応* | [TikTok Live自動録画](https://www.vodkeep.com/ja/tiktok-live-recorder/) |
+| グローバル | **Instagram Live** | **必須** | 対応* | [インスタライブ自動録画](https://www.vodkeep.com/ja/instagram-live-recorder/) |
+| グローバル | **Kick** | 不要 | 対応* | [Kick自動録画](https://www.vodkeep.com/ja/kick-live-recorder/) |
+| グローバル | **BIGO Live** | **必須** | 対応* | [BIGO Live自動録画](https://www.vodkeep.com/ja/bigo-live-recorder/) |
+| 韓国 | **CHZZK** | 任意 | 対応* | [CHZZK自動録画](https://www.vodkeep.com/ja/chzzk-recorder/) |
+| 韓国 | **SOOP** | 任意 | 対応* | [SOOP自動録画](https://www.vodkeep.com/ja/soop-recorder/) |
+| 韓国 | **PandaLive** | 任意 | 対応* | [PandaLive自動録画](https://www.vodkeep.com/ja/pandalive-recorder/) |
 
-- **無料プラン：** 全15サイト対応・1配信ルームまで**録画時間無制限・透かしなし**で利用できます（複数ルームの同時監視・同時録画が必要な場合のみ有料プラン）。
-- **PCの起動が必要：** クラウド録画ではなくご自身の Mac / Windows 上で録画する仕組みのため、監視・録画中はパソコンを起動した状態にしておく必要があります。
-- **終了済み配信の遡り取得は不可：** 配信中のライブをリアルタイムで受信・録画するため、すでに終了してアーカイブ非公開になった配信を後から保存することはできません。
+*\*コメント保存が有効で、配信からコメントを取得できる場合に別ファイルの `.ass` 字幕として保存されます。**BIGO Live** と **Instagram Live** は監視・録画を開始する前にブラウザログイン同期が必須です（期限切れ時は再同期してください）。*
 
-## お問い合わせ・対応サイトのリクエスト
+## 無料プラン・仕様の境界
 
-「この配信も録画したい」「使い方がわからない」などのご要望は、[GitHub Issues](https://github.com/vodkeep/vodkeep/issues) または [support@vodkeep.com](mailto:support@vodkeep.com) までお気軽にお送りください。
+- **無料プラン：** 全15サイト対応・録画時間無制限・透かしなし。ただし**待機中を含め同時に1枠まで**監視・録画できます（複数枠を同時に扱う場合のみ Pro）。
+- **ウィンドウを閉じる／終了：** ウィンドウを閉じるとバックグラウンドでタスクが継続しますが、アプリを完全に終了すると停止します。
+- **スリープ・再起動：** PCのスリープ中は録画できません。復帰後は配信が続いており再接続できた場合のみ再開します。**Microsoft Store版（Windows）**でPC起動後に自動で監視を再開するには、Windowsの `設定 → アプリ → スタートアップ` に加えて、VodKeep内の **「起動時に録画を自動再開」** も有効にしてください。
+- **配信中の公開ライブのみ対応：** 終了済み・非公開・削除済みのアーカイブ取得や、ツイキャスの合言葉などアクセス権のない配信の回避には対応していません。
+
+## お問い合わせ・要望
+
+[GitHub Issues](https://github.com/vodkeep/vodkeep/issues) または [support@vodkeep.com](mailto:support@vodkeep.com) までご連絡ください。
