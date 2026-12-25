@@ -2,7 +2,7 @@
 
 [English](../README.md) | [日本語](README.ja.md) | **한국어** | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [Español](README.es.md)
 
-복잡한 파이썬 스크립트나 명령어 없이 사용하는 **Mac · Windows용 라이브 방송 자동 녹화 프로그램**(`v1.0.3`). 방송 시작을 백그라운드에서 감지해 원본 화질 `.mp4` 영상과 별도의 `.ass` 채팅 자막 파일을 내 PC에 저장합니다.
+복잡한 파이썬 스크립트나 명령어 없이 사용하는 **Mac · Windows용 라이브 방송 자동 녹화 프로그램**(`v1.0.5`). 방송 시작을 백그라운드에서 감지해 원본 화질 `.mp4` 영상과 별도의 `.ass` 채팅 자막 파일을 내 PC에 저장합니다.
 
 ![VodKeep 데스크톱 UI 미리보기 (macOS / Windows)](../assets/vodkeep-desktop-preview.png)
 
