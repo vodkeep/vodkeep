@@ -2,7 +2,7 @@
 
 [English](../README.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [简体中文](README.zh-CN.md) | **繁體中文** | [Español](README.es.md)
 
-專為 **Mac 與 Windows** 設計的**直播自動錄影工具**（`v1.0.3`）。免手動安裝 FFmpeg 或 Python，於背景偵測開台並將原畫無重編碼封裝為 `.mp4`，同時可將即時聊天室匯出為獨立的 `.ass` 彈幕字幕。
+專為 **Mac 與 Windows** 設計的**直播自動錄影工具**（`v1.0.5`）。免手動安裝 FFmpeg 或 Python，於背景偵測開台並將原畫無重編碼封裝為 `.mp4`，同時可將即時聊天室匯出為獨立的 `.ass` 彈幕字幕。
 
 ![VodKeep 桌面端介面示意（macOS / Windows）](../assets/vodkeep-desktop-preview.png)
 
