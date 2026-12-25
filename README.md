@@ -2,7 +2,7 @@
 
 **English** | [日本語](docs/README.ja.md) | [한국어](docs/README.ko.md) | [简体中文](docs/README.zh-CN.md) | [繁體中文](docs/README.zh-TW.md) | [Español](docs/README.es.md)
 
-A **macOS & Windows desktop live stream recorder** (`v1.0.3`) with Chrome & Edge companion extensions. Monitor channels in the background, save source-quality video remuxed to `.mp4` without re-encoding, and export live chat as a separate, toggleable `.ass` subtitle file.
+A **macOS & Windows desktop live stream recorder** (`v1.0.5`) with Chrome & Edge companion extensions. Monitor channels in the background, save source-quality video remuxed to `.mp4` without re-encoding, and export live chat as a separate, toggleable `.ass` subtitle file.
 
 ![VodKeep desktop preview for macOS and Windows](assets/vodkeep-desktop-preview.png)
 
