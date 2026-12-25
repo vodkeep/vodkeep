@@ -2,7 +2,7 @@
 
 [English](../README.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | **Español**
 
-Aplicación de escritorio para **Mac y Windows** (`v1.0.3`) diseñada para **grabar directos y transmisiones en vivo automáticamente** en calidad original (empaquetado en `.mp4` sin re-codificación) con chat en vivo en un archivo `.ass` separado.
+Aplicación de escritorio para **Mac y Windows** (`v1.0.5`) diseñada para **grabar directos y transmisiones en vivo automáticamente** en calidad original (empaquetado en `.mp4` sin re-codificación) con chat en vivo en un archivo `.ass` separado.
 
 ![Vista previa ilustrativa de VodKeep para macOS y Windows](../assets/vodkeep-desktop-preview.png)
 
