@@ -2,7 +2,7 @@
 
 [English](../README.md) | **日本語** | [한국어](README.ko.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [Español](README.es.md)
 
-**Mac・Windows 両対応のライブ配信自動録画ソフト**（`v1.0.3`）。配信者URLを登録しておくだけでバックグラウンド待機し、映像は再エンコードなしの `.mp4`、コメントは別ファイルの `.ass` 字幕としてローカルに保存します。
+**Mac・Windows 両対応のライブ配信自動録画ソフト**（`v1.0.5`）。配信者URLを登録しておくだけでバックグラウンド待機し、映像は再エンコードなしの `.mp4`、コメントは別ファイルの `.ass` 字幕としてローカルに保存します。
 
 ![VodKeep デスクトップUIイメージ（macOS / Windows）](../assets/vodkeep-desktop-preview.png)
 
