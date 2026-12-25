@@ -2,7 +2,7 @@
 
 [English](../README.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | **简体中文** | [繁體中文](README.zh-TW.md) | [Español](README.es.md)
 
-面向 **15 个海外直播平台**的 **Mac / Windows 桌面端自动录制软件**（`v1.0.3`）。无需折腾 Python、Docker 或命令行脚本，添加主播链接后在后台监测开播，原画视频无重编码封装为 `.mp4`，并可导出独立的 `.ass` 实时弹幕字幕。
+面向 **15 个海外直播平台**的 **Mac / Windows 桌面端自动录制软件**（`v1.0.5`）。无需折腾 Python、Docker 或命令行脚本，添加主播链接后在后台监测开播，原画视频无重编码封装为 `.mp4`，并可导出独立的 `.ass` 实时弹幕字幕。
 
 > **说明**：VodKeep **仅支持国际版 TikTok、YouTube、Twitch 等 15 个海外平台，不支持抖音、快手、B 站等国内平台。**
 
