@@ -2,7 +2,7 @@
 
 [English](../README.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | **Español**
 
-Aplicación de escritorio para **Mac y Windows** (`v1.0.5`) diseñada para **grabar directos y transmisiones en vivo automáticamente** en calidad original (empaquetado en `.mp4` sin re-codificación) con chat en vivo en un archivo `.ass` separado.
+Aplicación de escritorio para **Mac y Windows** (`v1.0.7`) diseñada para **grabar directos y transmisiones en vivo automáticamente** en calidad original (empaquetado en `.mp4` sin re-codificación) con chat en vivo en un archivo `.ass` separado.
 
 ![Vista previa ilustrativa de VodKeep para macOS y Windows](../assets/vodkeep-desktop-preview.png)
 
@@ -12,6 +12,7 @@ Aplicación de escritorio para **Mac y Windows** (`v1.0.5`) diseñada para **gra
 | --- | --- |
 | **macOS (Apple Silicon)** | [Descargar `.dmg` (arm64)](https://api.vodkeep.com/api/download/vodkeep?platform=mac_arm) |
 | **macOS (Intel)** | [Descargar `.dmg` (x64)](https://api.vodkeep.com/api/download/vodkeep?platform=mac_x64) |
+| **macOS (Homebrew)** | `brew install --cask vodkeep/tap/vodkeep` |
 | **Windows 10/11** | [Microsoft Store (`9N94943B40QG`)](https://apps.microsoft.com/detail/9N94943B40QG?cid=vodkeep_github) |
 | **Extensión Chrome** | [VodKeep Companion — Chrome Web Store](https://chromewebstore.google.com/detail/cdaoknegpnfajbpcioekdcmmgfemahgg) |
 | **Extensión Edge** | [VodKeep Companion — Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/enmkdfiagcgdkhhhplimihiiobjcmegi) |
@@ -25,10 +26,9 @@ Aplicación de escritorio para **Mac y Windows** (`v1.0.5`) diseñada para **gra
 - **App nativa para Mac y Windows** — Sin línea de comandos ni captura de pantalla del navegador.
 - **MP4 original + chat `.ass` independiente** — El chat se guarda aparte cuando la opción está activada y la emisión lo ofrece (activable en VLC o IINA).
 - **Sincronización de sesión sin introducir contraseñas** — Inicia sesión en Chrome o Edge y sincroniza mediante VodKeep Companion (vuelve a sincronizar cuando caduque la sesión).
+- **Protección de disco lleno (`v1.0.7`)** — Detiene la grabación de forma segura y avisa cuando falta espacio en disco, evitando archivos dañados.
 
-## Plataformas compatibles (15)
-
-![15 plataformas compatibles con VodKeep](../assets/vodkeep-platforms-15.png)
+## Plataformas compatibles (18)
 
 | Región | Plataforma | Sincronización de sesión | Chat (`.ass`) | Guía |
 | --- | --- | :---: | :---: | --- |
@@ -47,12 +47,15 @@ Aplicación de escritorio para **Mac y Windows** (`v1.0.5`) diseñada para **gra
 | Japón | **MixChannel** | No requerida | Sí* | [Grabar MixChannel](https://www.vodkeep.com/es/mixch-recorder/) |
 | Japón | **Whowatch** | No requerida | Sí* | [Grabar Whowatch](https://www.vodkeep.com/es/whowatch-recorder/) |
 | Japón / TW | **17LIVE** | No requerida | Sí* | [Grabar 17LIVE](https://www.vodkeep.com/es/17live-recorder/) |
+| Global | **Rumble** | No requerida | Sí* | [Rumble (guía EN)](https://www.vodkeep.com/en/rumble-live-recorder/) |
+| RU / Global | **VK Video Live** | No requerida | Sí* | [VK Video Live (guía EN)](https://www.vodkeep.com/en/vk-video-live-recorder/) |
+| RU / Global | **Rutube** | No requerida | Sí* | [Rutube (guía EN)](https://www.vodkeep.com/en/rutube-live-recorder/) |
 
 *\*El chat se exporta como subtítulo `.ass` independiente cuando está activado y disponible en la emisión. En **BIGO Live** e **Instagram Live** es obligatorio sincronizar la sesión del navegador antes de vigilar o grabar (vuelve a sincronizar si caduca).*
 
 ## Plan gratuito y límites claros
 
-- **Plan gratuito:** Incluye las 15 plataformas sin límite de duración ni marcas de agua, con un máximo de **1 canal monitorizado o grabándose a la vez (incluido en espera)**.
+- **Plan gratuito:** Incluye las 18 plataformas sin límite de duración ni marcas de agua, con un máximo de **1 canal monitorizado o grabándose a la vez (incluido en espera)**.
 - **Cerrar ventana vs salir:** Cerrar la ventana mantiene VodKeep en segundo plano; salir completamente de la app detiene las tareas.
 - **Suspensión y reinicio:** Durante la suspensión se pierde ese tramo y solo continúa al despertar si el directo sigue activo y logra reconectarse. En la **versión de Microsoft Store para Windows**, para reanudar tras reiniciar debes activar VodKeep en `Configuración de Windows → Aplicaciones → Inicio` y activar **«Iniciar grabación al abrir»** dentro de VodKeep.
 - **Solo emisiones en vivo:** No puede recuperar directos ya terminados, privados o eliminados.
