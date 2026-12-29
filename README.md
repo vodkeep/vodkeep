@@ -64,6 +64,11 @@ Looking for a local-first comparison? See [VodKeep vs StreamRecorder.io](https:/
 - **Sleep & reboot:** Recording misses time while your computer sleeps and resumes only if the stream is still live and reconnects. For the **Microsoft Store Windows build**, resuming monitoring after a reboot requires enabling **both** VodKeep in `Windows Settings → Apps → Startup` **and** **"Auto-Start Tasks on Launch"** inside VodKeep Settings.
 - **Live broadcasts only:** VodKeep records active live streams; it cannot recover broadcasts that have already ended, been made private, or been deleted.
 
+## Free Online Tools & Open-Source Extensions
+
+- **Kick VOD & Clip Downloader (Online Web Tool, No Install):** [vodkeep.com/en/tools/kick-vod-downloader](https://www.vodkeep.com/en/tools/kick-vod-downloader/?utm_source=github&utm_medium=readme&utm_campaign=vodkeep_repo_crosslink) — download public Kick VODs and clips up to `1080p60` MP4 with range trimming and zero watermarks.
+- **VOD Downloader for Kick (Open-Source Extension, MIT):** [vodkeep/kick-vod-downloader](https://github.com/vodkeep/kick-vod-downloader) · [Microsoft Edge Add-ons (`v0.2.0`)](https://microsoftedge.microsoft.com/addons/detail/gakkfjicbecealonpnjlnefdofadjcjn) — 1-click local browser downloader with zero backend.
+
 ## Feedback & Support
 
 Open an issue in [GitHub Issues](https://github.com/vodkeep/vodkeep/issues) or email [support@vodkeep.com](mailto:support@vodkeep.com).
