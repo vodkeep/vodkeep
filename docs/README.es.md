@@ -60,6 +60,10 @@ Aplicación de escritorio para **Mac y Windows** (`v1.0.7`) diseñada para **gra
 - **Suspensión y reinicio:** Durante la suspensión se pierde ese tramo y solo continúa al despertar si el directo sigue activo y logra reconectarse. En la **versión de Microsoft Store para Windows**, para reanudar tras reiniciar debes activar VodKeep en `Configuración de Windows → Aplicaciones → Inicio` y activar **«Iniciar grabación al abrir»** dentro de VodKeep.
 - **Solo emisiones en vivo:** No puede recuperar directos ya terminados, privados o eliminados.
 
+## Herramientas online gratuitas y código abierto
+
+- **Descargador de chat de Twitch online (gratis y sin instalación) / CLI MIT:** [vodkeep.com/es/tools/twitch-chat-downloader](https://www.vodkeep.com/es/tools/twitch-chat-downloader/?utm_source=github&utm_medium=readme&utm_campaign=vodkeep_repo_crosslink) · [vodkeep/twitch-chat-downloader](https://github.com/vodkeep/twitch-chat-downloader) — descarga el chat de VODs y clips públicos de Twitch en `.ass` en color, `.srt`, `.txt` o `.json`.
+
 ## Soporte
 
 Abre un reporte en [GitHub Issues](https://github.com/vodkeep/vodkeep/issues) o escribe a [support@vodkeep.com](mailto:support@vodkeep.com).

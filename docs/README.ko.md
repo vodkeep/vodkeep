@@ -60,6 +60,10 @@
 - **절전 · 재부팅:** PC가 절전 모드인 동안은 녹화가 누락되며, 깨어난 뒤 방송이 진행 중이고 재연결될 때만 이어집니다. **Microsoft Store Windows 버전**에서 재부팅 후 자동으로 모니터링을 재개하려면 Windows `설정 → 앱 → 시작프로그램`과 VodKeep 설정의 **「실행 시 녹화 자동 시작」**을 모두 켜야 합니다.
 - **실시간 방송만 지원:** 이미 종료되었거나 비공개·삭제된 다시보기는 소급 저장할 수 없습니다.
 
+## 무료 온라인 도구 및 오픈소스
+
+- **트위치 채팅 기록·로그 다운로드 (설치 없음·무료) / MIT CLI:** [vodkeep.com/ko/tools/twitch-chat-downloader](https://www.vodkeep.com/ko/tools/twitch-chat-downloader/?utm_source=github&utm_medium=readme&utm_campaign=vodkeep_repo_crosslink) · [vodkeep/twitch-chat-downloader](https://github.com/vodkeep/twitch-chat-downloader) — 공개 다시보기와 클립의 채팅을 색상 `.ass`, `.srt`, `.txt`, `.json`으로 저장할 수 있습니다.
+
 ## 문의 및 피드백
 
 [GitHub Issues](https://github.com/vodkeep/vodkeep/issues) 또는 [support@vodkeep.com](mailto:support@vodkeep.com)으로 연락해 주세요.

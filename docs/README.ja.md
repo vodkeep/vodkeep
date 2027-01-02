@@ -61,6 +61,10 @@
 - **スリープ・再起動：** PCのスリープ中は録画できません。復帰後は配信が続いており再接続できた場合のみ再開します。**Microsoft Store版（Windows）**でPC起動後に自動で監視を再開するには、Windowsの `設定 → アプリ → スタートアップ` に加えて、VodKeep内の **「起動時に録画を自動再開」** も有効にしてください。
 - **配信中の公開ライブのみ対応：** 終了済み・非公開・削除済みのアーカイブ取得や、ツイキャスの合言葉などアクセス権のない配信の回避には対応していません。
 
+## 無料オンラインツール・オープンソース
+
+- **Twitch コメント保存・抽出ツール（インストール不要・無料）／MIT CLI:** [vodkeep.com/ja/tools/twitch-chat-downloader](https://www.vodkeep.com/ja/tools/twitch-chat-downloader/?utm_source=github&utm_medium=readme&utm_campaign=vodkeep_repo_crosslink) · [vodkeep/twitch-chat-downloader](https://github.com/vodkeep/twitch-chat-downloader) — 公開アーカイブや切り抜きクリップのコメントをニコニコ風 `.ass`・`.srt`・`.txt`・`.json` で保存できます。
+
 ## お問い合わせ・要望
 
 [GitHub Issues](https://github.com/vodkeep/vodkeep/issues) または [support@vodkeep.com](mailto:support@vodkeep.com) までご連絡ください。

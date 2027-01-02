@@ -60,6 +60,10 @@
 - **休眠與重新開機：** 電腦休眠期間會漏錄，喚醒後僅在直播仍進行且成功重連時繼續。**Microsoft Store Windows 版**如需開機後自動恢復監測，須**同時**在 Windows `設定 → 應用程式 → 啟動` 開啟自啟，並於 VodKeep 設定開啟 **「啟動時自動開始錄製」**。
 - **僅支援即時直播：** 無法事後下載已結束、設為不公開或已刪除的回放。
 
+## 免費線上工具與開源專案
+
+- **Twitch（圖奇）聊天室擷取與紀錄下載（免安裝·免費）／MIT CLI：** [vodkeep.com/zh-tw/tools/twitch-chat-downloader](https://www.vodkeep.com/zh-tw/tools/twitch-chat-downloader/?utm_source=github&utm_medium=readme&utm_campaign=vodkeep_repo_crosslink) · [vodkeep/twitch-chat-downloader](https://github.com/vodkeep/twitch-chat-downloader) — 在瀏覽器直接匯出公開 VOD 與剪輯片段的彩色 `.ass`、`.srt`、`.txt` 或 `.json` 聊天室紀錄。
+
 ## 回報與支援
 
 [GitHub Issues](https://github.com/vodkeep/vodkeep/issues) 或來信 [support@vodkeep.com](mailto:support@vodkeep.com)。
