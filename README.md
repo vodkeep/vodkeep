@@ -68,6 +68,7 @@ Looking for a local-first comparison? See [VodKeep vs StreamRecorder.io](https:/
 
 - **Kick VOD & Clip Downloader (Online Web Tool, No Install):** [vodkeep.com/en/tools/kick-vod-downloader](https://www.vodkeep.com/en/tools/kick-vod-downloader/?utm_source=github&utm_medium=readme&utm_campaign=vodkeep_repo_crosslink) — download public Kick VODs and clips up to `1080p60` MP4 with range trimming and zero watermarks.
 - **VOD Downloader for Kick (Open-Source Extension, MIT):** [vodkeep/kick-vod-downloader](https://github.com/vodkeep/kick-vod-downloader) · [Microsoft Edge Add-ons (`v0.2.0`)](https://microsoftedge.microsoft.com/addons/detail/gakkfjicbecealonpnjlnefdofadjcjn) — 1-click local browser downloader with zero backend.
+- **Twitch Chat Downloader (Online Tool & MIT CLI/Library):** [vodkeep.com/en/tools/twitch-chat-downloader](https://www.vodkeep.com/en/tools/twitch-chat-downloader/?utm_source=github&utm_medium=readme&utm_campaign=vodkeep_repo_crosslink) · [vodkeep/twitch-chat-downloader](https://github.com/vodkeep/twitch-chat-downloader) — zero-dependency browser tool & CLI to export public Twitch VOD/Clip chat as colored `.ass`, merged `.srt`, `.txt`, or `.json`.
 
 ## Feedback & Support
 
